@@ -1,16 +1,8 @@
-export interface AOI {
+export type AOIType = {
     id: string;
     name: string;
-    type: 'point' | 'line' | 'polygon' | 'rectangle';
-    coordinates: [number, number][] | [number, number];
-    area?: number;
-    length?: number;
-    created: Date;
-}
+    geojson: GeoJSON.Feature;
+    created: string;
+};
 
-export interface SearchResult {
-    display_name: string;
-    lat: string;
-    lon: string;
-    boundingbox: string[];
-}
+export type DrawAction = "polygon" | "pen" | "erase" | null;
