@@ -27,8 +27,7 @@ export function useLeafletMap({
                                   updateAOI,
                                   bulkDeleteAOIs,
                                   aoiList,
-                                  flyToAOI,
-                                  removeAOI,
+
                               }: UseLeafletMapProps) {
     const mapRef = useRef<L.Map | null>(null);
     const drawnItemsRef = useRef<L.FeatureGroup | null>(null);
